@@ -1,5 +1,5 @@
 # Current version v0
-Creating an asset from Excel file
+* Creating an asset from Excel file
 * Publishing the Assets file (manually) => Exporting data from the Excel file in  XML format and upload it on OneDrive
 
 # Ongoing version v1.0
